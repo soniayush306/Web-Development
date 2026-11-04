@@ -41,3 +41,25 @@ TestFrom.addEventListener("submit", (e) => {
 });
 
 console.log(testFromDataJSON);
+
+const SomeData = {
+  name: "Ayush",
+  age: "21",
+  clg: "LNCTS",
+};
+console.log(SomeData);
+
+const JsonToString = JSON.stringify(SomeData);
+console.log(JsonToString);
+
+const StringToJson = JSON.parse(JsonToString);
+console.log(StringToJson);
+
+// Template Litrals
+
+var Name = "Ayush";
+var Marks = "53";
+
+console.log("Score of Student", Name, "is", Marks);
+
+console.log(`Score of Student ${Name} is ${Marks}`);
