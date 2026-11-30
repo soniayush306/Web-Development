@@ -3,7 +3,7 @@ public class Main{
 	class Hospital{
         class Doctor{
             class DrAyush{
-                
+                system.out.println(HAHAHAHAHAHAHAHAHAHAAAAA);
             }
         }
    }
