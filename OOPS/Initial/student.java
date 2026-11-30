@@ -1,9 +1,10 @@
 
 // Top Level Class
-class Student{
+public class Student{
     public static void main (String[] args)
     {
-
+        int x = 45;
+        Ayush obj = new Ayush() ;
     }
 }
 
@@ -24,5 +25,5 @@ class Ayush{
 
 // Top Level Class
 class Satyam{
-    
+
 }
